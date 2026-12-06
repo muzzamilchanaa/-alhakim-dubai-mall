@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101010">
+<title>ALHAKIM DUBAI MALL</title>
+<style>
+:root{--gold:#d6b45c;--black:#101010;--cream:#f7f3e8}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f7f5ef;color:#171717}
+header{background:#101010;color:white;text-align:center;padding:26px 15px;border-bottom:4px solid var(--gold)}
+.brand{font-family:Georgia,serif;color:var(--gold);font-size:clamp(27px,6vw,42px);letter-spacing:1px;font-weight:bold}
+.tag{color:#eee;margin-top:8px;font-size:14px}
+nav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:14px;background:#1b1b1b}
+nav a{color:var(--gold);text-decoration:none;border:1px solid #786331;padding:8px 13px;border-radius:20px;font-size:14px}
+.hero{background:linear-gradient(120deg,#171717,#34302a);color:white;text-align:center;padding:40px 15px}
+.hero h1{color:var(--gold);margin:0 0 10px;font-size:28px}.hero p{margin:0 auto 18px;max-width:520px;line-height:1.8}
+.note{font-size:12px;color:#ddd}
+main{max-width:1050px;margin:auto;padding:22px 14px}
+h2{text-align:center;color:#2b261a;margin:10px 0 18px}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:28px}
+.cat{background:#fff;border:1px solid #e5d9b9;border-radius:12px;text-align:center;padding:15px 5px;font-weight:bold}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:14px}
+.card{background:white;border:1px solid #e6e0d2;border-radius:12px;overflow:hidden;box-shadow:0 3px 12px #0000000a}
+.photo{height:145px;background:#eee8d9;display:grid;place-items:center;color:#756b54;font-size:42px}
+.card .info{padding:12px}.name{font-weight:bold;margin-bottom:7px}.price{color:#98721d;font-weight:bold;margin-bottom:10px}
+.order{display:block;text-align:center;text-decoration:none;background:#176b42;color:white;padding:10px;border-radius:8px;font-size:14px}
+.setup{background:white;border:1px dashed #b99a4d;border-radius:12px;padding:16px;margin-top:25px}
+label{display:block;font-weight:bold;margin:8px 0}input{width:100%;padding:12px;border:1px solid #ccc;border-radius:8px;font-size:16px}
+footer{background:#101010;color:#ddd;text-align:center;padding:20px;margin-top:30px;border-top:3px solid var(--gold)}
+@media(max-width:520px){.categories{grid-template-columns:repeat(2,1fr)}.photo{height:125px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">ALHAKIM DUBAI MALL</div>
+  <div class="tag">کپڑوں کی خوبصورت آن لائن شاپ</div>
+</header>
+<nav>
+  <a href="#gents">Gents</a><a href="#ladies">Ladies</a><a href="#girls">Girls</a><a href="#kids">Kids</a>
+</nav>
+<section class="hero">
+  <h1>خوش آمدید!</h1>
+  <p>اپنی پسند کے کپڑے دیکھیں، قیمت معلوم کریں اور WhatsApp پر آرڈر بھیجیں۔</p>
+  <div class="note">تمام قیمتیں پاکستانی روپے (PKR) میں</div>
+</section>
+<main>
+  <h2>ہماری کلیکشن</h2>
+  <section class="categories">
+    <div class="cat">👔 Gents</div><div class="cat">👗 Ladies</div><div class="cat">🎀 Girls</div><div class="cat">🧒 Kids</div>
+  </section>
+  <h2>منتخب کپڑے</h2>
+  <section class="products">
+    <article class="card" id="gents"><div class="photo">👔</div><div class="info"><div class="name">Men's Collection</div><div class="price">قیمت: دکان سے معلوم کریں</div><a class="order" href="#whatsapp" onclick="return order('Men’s Collection')">WhatsApp پر آرڈر</a></div></article>
+    <article class="card" id="ladies"><div class="photo">👗</div><div class="info"><div class="name">Ladies Collection</div><div class="price">قیمت: دکان سے معلوم کریں</div><a class="order" href="#whatsapp" onclick="return order('Ladies Collection')">WhatsApp پر آرڈر</a></div></article>
+    <article class="card" id="girls"><div class="photo">🎀</div><div class="info"><div class="name">Girls Collection</div><div class="price">قیمت: دکان سے معلوم کریں</div><a class="order" href="#whatsapp" onclick="return order('Girls Collection')">WhatsApp پر آرڈر</a></div></article>
+    <article class="card" id="kids"><div class="photo">🧒</div><div class="info"><div class="name">Kids Collection</div><div class="price">قیمت: دکان سے معلوم کریں</div><a class="order" href="#whatsapp" onclick="return order('Kids Collection')">WhatsApp پر آرڈر</a></div></article>
+  </section>
+  <section class="setup" id="whatsapp">
+    <h2>WhatsApp نمبر شامل کریں</h2>
+    <p>یہ عارضی سیٹ اپ ہے۔ اپنا WhatsApp نمبر بعد میں ملک کے کوڈ کے ساتھ درج کریں، مثال: 923001234567</p>
+    <label for="phone">WhatsApp نمبر (عارضی طور پر خالی)</label>
+    <input id="phone" inputmode="numeric" placeholder="مثال: 923001234567">
+    <p class="note" style="color:#555">نمبر اس صفحے پر عارضی طور پر استعمال ہوگا؛ صفحہ دوبارہ کھولنے پر دوبارہ درج کرنا پڑ سکتا ہے۔</p>
+  </section>
+</main>
+<footer>ALHAKIM DUBAI MALL<br><small>Gents • Ladies • Girls • Kids</small></footer>
+<script>
+function order(item){
+ const phone=document.getElementById('phone').value.replace(/\D/g,'');
+ if(!phone){alert('براہِ کرم پہلے WhatsApp نمبر درج کریں۔');return false;}
+ const msg='السلام علیکم، مجھے '+item+' کے بارے میں معلومات اور آرڈر کرنا ہے۔';
+ window.open('https://wa.me/'+phone+'?text='+encodeURIComponent(msg),'_blank');
+ return false;
+}
+</script>
+</body>
+</html>
